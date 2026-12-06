@@ -101,41 +101,41 @@ Actualmente soy practicante en la **Dirección de Ordenamiento y Desarrollo Fís
 ## ✦ What I do
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### 🌐 Web development
 Monolithic and decoupled apps with **Laravel** and **Django**: authentication, roles, CRUDs, admin and client panels.
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### ☁️ Cloud & microservices
 Architectures on **AWS** (EC2, S3, RDS, Aurora, VPC, Fargate, CloudWatch, CloudFormation) with **Docker** and **Kubernetes**.
 
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 📊 Data & ML
 Data pipelines in **Python**, supervised and unsupervised learning with **scikit-learn** and **Orange**, interactive dashboards.
 
-    </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🔐 Governance & security
 IT audit, **ISO 27001 / 27002**, **COBIT 2019**, cybersecurity and networking foundations (**Cisco**).
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 <br/>
 
 <!-- ═══════════ FEATURED PROJECTS ═══════════
-     Reemplaza REPO_1 / REPO_2 por los nombres de tus repositorios
-     y quita las marcas de comentario (<!-- y -->) de este bloque.
+     Reemplaza REPO_1 y REPO_2 por los nombres de tus repositorios
+     y borra la apertura y el cierre de este comentario para activarlo.
 
 ## ✦ Featured projects
 
