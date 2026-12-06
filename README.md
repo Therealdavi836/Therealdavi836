@@ -123,6 +123,14 @@ IT audit, **ISO 27001 / 27002**, **COBIT 2019**, cybersecurity and networking fo
 
 <br/>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/output/github-snake.svg" />
+    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/output/github-snake.svg" />
+  </picture>
+</div>
+
 <!-- ═══════════ STATS ═══════════ -->
 ## ✦ GitHub stats
 
