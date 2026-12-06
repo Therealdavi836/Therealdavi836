@@ -179,13 +179,6 @@ IT audit, **ISO 27001 / 27002**, **COBIT 2019**, cybersecurity and networking fo
   <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/output/github-snake.svg" />
 </picture>
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Therealdavi836&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20activity" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Therealdavi836&theme=github-light&hide_border=true&area=true&custom_title=Contribution%20activity" />
-  <img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Therealdavi836&theme=github-light&hide_border=true&area=true&custom_title=Contribution%20activity" />
-</picture>
 
 </div>
 
