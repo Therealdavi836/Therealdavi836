@@ -9,9 +9,13 @@
 
 <br/>
 
-![Universidad Nacional](https://img.shields.io/badge/UNAL_Manizales-2D2D2D?style=for-the-badge&logo=googlescholar&logoColor=white)
+![UNAL](https://img.shields.io/badge/UNAL_Manizales-2D2D2D?style=for-the-badge&logo=googlescholar&logoColor=white)
 ![Location](https://img.shields.io/badge/Manizales,_Colombia-7AA2F7?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Status](https://img.shields.io/badge/Open_to_opportunities-9ECE6A?style=for-the-badge&logo=handshake&logoColor=white)
+
+<a href="https://www.linkedin.com/in/juan-david-fajardo-betancourt-657212252/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:fajardodavid567@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="#-contributions"><img src="https://img.shields.io/badge/Jump_to-Contributions-BB9AF7?style=flat-square" alt="Jump to contributions"/></a>
 
 </div>
 
@@ -24,8 +28,6 @@ I'm a **Computer Systems Administration** student at the **Universidad Nacional 
 
 I like turning ideas into well-structured systems: decoupled architectures, clean relational models, containerized deployments and dashboards that make data easy to understand.
 
-> *"Knowledge is power — and every day is a new chance to grow and persevere."* 🚀
-
 <table>
   <tr>
     <td>🎓 <b>Studying</b></td>
@@ -33,7 +35,7 @@ I like turning ideas into well-structured systems: decoupled architectures, clea
   </tr>
   <tr>
     <td>💼 <b>Now</b></td>
-    <td>Intern at DODF · UNAL Manizales — technical support, dashboards & digital repositories</td>
+    <td>Intern at DODF · UNAL Manizales: technical support, dashboards & digital repositories</td>
   </tr>
   <tr>
     <td>🔭 <b>Exploring</b></td>
@@ -45,34 +47,53 @@ I like turning ideas into well-structured systems: decoupled architectures, clea
   </tr>
 </table>
 
+<details>
+<summary>🇨🇴 <b>Leer en español</b></summary>
+<br/>
+
+Soy estudiante de **Administración de Sistemas Informáticos** en la **Universidad Nacional de Colombia, Sede Manizales**, con experiencia práctica en **desarrollo web, ciencia de datos e infraestructura cloud**.
+
+Me gusta convertir ideas en sistemas bien estructurados: arquitecturas desacopladas, modelos relacionales limpios, despliegues con contenedores y dashboards que hacen los datos fáciles de entender.
+
+Actualmente soy practicante en la **Dirección de Ordenamiento y Desarrollo Físico (DODF)** de la UNAL Manizales, y estoy explorando Kubernetes, FastAPI, Next.js, inteligencia artificial y DevSecOps.
+
+</details>
+
+> *"Knowledge is power, and every day is a new chance to grow and persevere."* 🚀
+
 <br/>
 
 <!-- ═══════════ TECH STACK ═══════════ -->
 ## ✦ Tech stack
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=php,py,java,js,html,css&theme=dark" alt="Languages"/>
-
-**Frameworks & libraries**
-
-<img src="https://skillicons.dev/icons?i=laravel,django,flask,fastapi,react,nextjs,bootstrap&theme=dark" alt="Frameworks"/>
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite&theme=dark" alt="Databases"/>
-
-**Cloud, DevOps & Systems**
-
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github,jira&theme=dark" alt="Cloud and DevOps"/>
-
-**Data & BI**
-
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+<table>
+  <tr>
+    <td width="170"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=php,py,java,js,html,css" alt="Languages"/></td>
+  </tr>
+  <tr>
+    <td><b>Frameworks</b></td>
+    <td><img src="https://skillicons.dev/icons?i=laravel,django,flask,fastapi,react,nextjs,bootstrap" alt="Frameworks"/></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite" alt="Databases"/></td>
+  </tr>
+  <tr>
+    <td><b>Cloud & DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,git,github,jira" alt="Cloud and DevOps"/></td>
+  </tr>
+  <tr>
+    <td><b>Data & BI</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+      <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau"/>
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -112,8 +133,30 @@ IT audit, **ISO 27001 / 27002**, **COBIT 2019**, cybersecurity and networking fo
 
 <br/>
 
+<!-- ═══════════ FEATURED PROJECTS ═══════════
+     Reemplaza REPO_1 / REPO_2 por los nombres de tus repositorios
+     y quita las marcas de comentario (<!-- y -->) de este bloque.
+
+## ✦ Featured projects
+
+<div align="center">
+  <a href="https://github.com/Therealdavi836/REPO_1">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Therealdavi836&repo=REPO_1&theme=tokyonight&hide_border=true" alt="REPO_1"/>
+  </a>
+  <a href="https://github.com/Therealdavi836/REPO_2">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Therealdavi836&repo=REPO_2&theme=tokyonight&hide_border=true" alt="REPO_2"/>
+  </a>
+</div>
+
+<br/>
+-->
+
 <!-- ═══════════ CERTIFICATIONS ═══════════ -->
 ## ✦ Courses & certifications
+
+<details>
+<summary><b>View all (5)</b></summary>
+<br/>
 
 ![AWS](https://img.shields.io/badge/AWS_Academy-Cloud_Foundations-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![CCNA](https://img.shields.io/badge/Cisco-CCNA:_Intro_to_Networks-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
@@ -121,46 +164,64 @@ IT audit, **ISO 27001 / 27002**, **COBIT 2019**, cybersecurity and networking fo
 ![Linux](https://img.shields.io/badge/NDG-Linux_Unhatched-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![English](https://img.shields.io/badge/English-B2-7AA2F7?style=flat-square&logo=googletranslate&logoColor=white)
 
+</details>
+
 <br/>
 
+<!-- ═══════════ CONTRIBUTIONS ═══════════ -->
+## ✦ Contributions
+
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/output/github-snake.svg" />
-    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/output/github-snake.svg" />
-  </picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/output/github-snake.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/output/github-snake.svg" />
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Therealdavi836&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20activity" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Therealdavi836&theme=github-light&hide_border=true&area=true&custom_title=Contribution%20activity" />
+  <img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Therealdavi836&theme=github-light&hide_border=true&area=true&custom_title=Contribution%20activity" />
+</picture>
+
 </div>
+
+<br/>
 
 <!-- ═══════════ STATS ═══════════ -->
 ## ✦ GitHub stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Therealdavi836&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&icon_color=BB9AF7&text_color=C0CAF5&rank_icon=github" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Therealdavi836&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=C0CAF5" alt="Top languages"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Therealdavi836&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Therealdavi836&show_icons=true&theme=default&hide_border=true&title_color=3D59A1&icon_color=7847BD&text_color=343B58&rank_icon=github" />
+  <img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Therealdavi836&show_icons=true&theme=default&hide_border=true&title_color=3D59A1&icon_color=7847BD&text_color=343B58&rank_icon=github" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Therealdavi836&layout=compact&theme=tokyonight&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Therealdavi836&layout=compact&theme=default&hide_border=true&title_color=3D59A1&text_color=343B58" />
+  <img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Therealdavi836&layout=compact&theme=default&hide_border=true&title_color=3D59A1&text_color=343B58" />
+</picture>
 
-<img src="https://streak-stats.demolab.com/?user=Therealdavi836&theme=tokyonight&hide_border=true&background=0D1117&ring=7AA2F7&fire=BB9AF7&currStreakLabel=C0CAF5" alt="GitHub streak"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Therealdavi836&theme=tokyonight&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Therealdavi836&theme=default&hide_border=true" />
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Therealdavi836&theme=default&hide_border=true" />
+</picture>
 
 </div>
 
 <br/>
 
-<!-- ═══════════ CONTACT ═══════════ -->
-## ✦ Let's connect
-
+<!-- ═══════════ FOOTER ═══════════ -->
 <div align="center">
-
-<a href="https://www.linkedin.com/in/juan-david-fajardo-betancourt-657212252/">
-  <img src="https://img.shields.io/badge/LinkedIn-Juan_David_Fajardo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:fajardodavid567@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24&height=120&section=footer" width="100%" alt="footer"/>
 
-<sub>Thanks for stopping by ✨ — built with curiosity, coffee and a lot of commits.</sub>
+<sub>Thanks for stopping by ✨ · Built with curiosity, coffee and a lot of commits.</sub>
 
 </div>
