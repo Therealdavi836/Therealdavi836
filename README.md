@@ -197,14 +197,14 @@ IT audit, **ISO 27001 / 27002**, **COBIT 2019**, cybersecurity and networking fo
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Therealdavi836&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Therealdavi836&show_icons=true&theme=default&hide_border=true&title_color=3D59A1&icon_color=7847BD&text_color=343B58&rank_icon=github" />
-  <img height="180" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Therealdavi836&show_icons=true&theme=default&hide_border=true&title_color=3D59A1&icon_color=7847BD&text_color=343B58&rank_icon=github" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/main/profile-summary-card-output/tokyonight/3-stats.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/main/profile-summary-card-output/github/3-stats.svg" />
+  <img width="48%" alt="GitHub stats" src="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/main/profile-summary-card-output/github/3-stats.svg" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Therealdavi836&layout=compact&theme=tokyonight&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Therealdavi836&layout=compact&theme=default&hide_border=true&title_color=3D59A1&text_color=343B58" />
-  <img height="180" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Therealdavi836&layout=compact&theme=default&hide_border=true&title_color=3D59A1&text_color=343B58" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/main/profile-summary-card-output/github/2-most-commit-language.svg" />
+  <img width="48%" alt="Top languages by commits" src="https://raw.githubusercontent.com/Therealdavi836/Therealdavi836/main/profile-summary-card-output/github/2-most-commit-language.svg" />
 </picture>
 
 <picture>
