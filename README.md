@@ -24,7 +24,7 @@
 <!-- ═══════════ ABOUT ═══════════ -->
 ## ✦ About me
 
-I'm a **software developer** and **Computer Systems Administration** student at the **Universidad Nacional de Colombia, Manizales** 🇨🇴, focused on **data analysis, agentic AI-assisted development and IT project management**.
+I'm a **software developer** and **Computer Systems Administrator** at the **Universidad Nacional de Colombia, Manizales** 🇨🇴, focused on **data analysis, agentic AI-assisted development and IT project management**.
 
 I build web applications with different software architectures, on relational and non-relational databases, containerized with Docker and Kubernetes.
 
