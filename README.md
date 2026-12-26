@@ -63,7 +63,7 @@ Realicé mi práctica en la **Dirección de Ordenamiento y Desarrollo Físico (D
 
 </details>
 
-> *"Knowledge is power, and every day is a new chance to grow and persevere."* 🚀
+> *"The development of intelligence is inseparable from that of affectivity."* 🚀
 
 <br/>
 
